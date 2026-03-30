@@ -1,0 +1,14 @@
+[
+  {
+    "salvo_em": "2026-03-30 20:31:08",
+    "consulta": "agora",
+    "cidade": "Belo Horizonte, MG",
+    "dados": {
+      "temperatura_c": 21.7,
+      "condicao": "trovoada",
+      "umidade_pct": 81,
+      "vento_kmh": 4.0,
+      "chuva_mm": 0.7
+    }
+  }
+]
